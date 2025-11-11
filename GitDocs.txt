@@ -1,0 +1,4 @@
+1. Make a new server name=Jenkins Server
+2. Make new keys
+3. Set protocols, open port 8080
+4. Launch the instance
